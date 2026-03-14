@@ -71,6 +71,9 @@ public sealed record UserReadingProfileDto
     /// <inheritdoc cref="AppUserReadingProfile.DisableWidthOverride"/>
     public BreakPoint DisableWidthOverride { get; set; } = BreakPoint.Never;
 
+    /// <inheritdoc cref="AppUserReadingProfile.WebtoonScrollAmount"/>
+    public int WebtoonScrollAmount { get; set; } = 85;
+
     #endregion
 
     #region EpubReader
