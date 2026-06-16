@@ -57,18 +57,20 @@
         "processed": "Processado",
         "not-processed": "Não Processado",
         "special": "{{entity-title.special}}",
-        "generate-scrobble-events": "Eventos de Preenchimento",
         "token-expired": "Seu token AniList expirou! Os eventos de scrobbling não serão processados até que você renove na página Contas.",
         "scrobbling-disabled": "O scrobbling está desativado nas configurações da sua conta.",
         "select-all-label": "Selecionar tudo",
-        "delete-selected-label": "Excluir selecionado(s)"
+        "delete-selected-label": "Excluir selecionado(s)",
+        "provider-header": "Provedor",
+        "read-status-update": "Status: {{status}}"
     },
     "scrobble-event-type-pipe": {
         "chapter-read": "Progresso da Leitura",
         "score-updated": "Atualizar Avaliação",
         "want-to-read-add": "Quero Ler: Adicionar",
         "want-to-read-remove": "Quero Ler: Remover",
-        "review": "Atualizar Análise"
+        "review": "Atualizar Análise",
+        "read-status-update": "Atualização de Status de Leitura"
     },
     "spoiler": {
         "click-to-show": "Spoiler, clique para mostrar"
@@ -500,7 +502,7 @@
     "invite-user": {
         "title": "Convidar Usuário",
         "close": "{{common.close}}",
-        "description": "Convide um usuário para o seu servidor digitando o email dele. Eles receberão um e-mail para criar uma conta. Para isso funcionar, você deve ter os campos de configuração, Nome do Host e Email definidos na guia <a href=\"/settings#email\" rel=\"noopener noreferrer\" target=\"_blank\">Email</a>, caso contrário, um link será apresentado a você para configuração em nome do usuário.<br/><br/>O e-mail não precisa ser válido.",
+        "description": "Convide um usuário para o seu servidor inserindo o e-mail dele. Ele receberá um e-mail para criar uma conta. Para que isso funcione, é necessário que os campos Nome do Host e E-mail estejam configurados na aba <a href=\"/settings#admin-email\" rel=\"noopener noreferrer\" target=\"_blank\">E-mail</a>; caso contrário, um link será apresentado para que você o configure em nome do usuário.<br/><br/>Não é obrigatório que o e-mail seja válido.",
         "email": "{{common.email}}",
         "required-field": "{{common.required-field}}",
         "setup-user-title": "Usuário Convidado",
@@ -521,63 +523,6 @@
         "select-all": "{{common.select-all}}",
         "deselect-all": "{{common.deselect-all}}",
         "no-data": "Ainda não há bibliotecas configuradas."
-    },
-    "license": {
-        "title": "Licença Kavita+",
-        "manage": "Gerenciar",
-        "invalid-license-tooltip": "se sua assinatura terminou, você deve enviar um e-mail para o suporte para criar uma nova assinatura",
-        "check": "Checar",
-        "cancel": "{{common.cancel}}",
-        "edit": "{{common.edit}}",
-        "buy": "Comprar",
-        "activate": "Ativar",
-        "renew": "Renovar",
-        "no-license-key": "Sem chave de licença",
-        "license-valid": "Licença é Válida",
-        "license-not-valid": "Licença Não é Válida",
-        "loading": "{{common.loading}}",
-        "activate-description": "Insira a chave de licença e o e-mail usados para se registrar no Stripe",
-        "activate-license-label": "Chave de licença",
-        "activate-email-label": "{{common.email}}",
-        "activate-discordId-label": "ID do Usuário do Discord",
-        "activate-discordId-tooltip": "Vincule sua conta Discord ao Kavita+. Isso concede acesso a canais ocultos para moldar Kavita.",
-        "discord-validation": "Este não é um ID de usuário válido do Discord. Seu ID de usuário não é seu nome de usuário discord.",
-        "activate-delete": "{{common.delete}}",
-        "activate-reset": "Redefinir Licença",
-        "activate-reset-tooltip": "Invalidar um registro anterior usando sua licença. Requer licença e e-mail",
-        "activate-save": "{{common.save}}",
-        "kavita+-desc-part-1": "Kavita+ é um serviço de assinatura premium que desbloqueia recursos para todos os usuários nesta instância Kavita. Compre uma assinatura para desbloquear ",
-        "kavita+-desc-part-2": "benefícios premium",
-        "kavita+-desc-part-3": "hoje!",
-        "kavita+-requirement": "Kavita+ foi projetado para funcionar apenas com os 3 lançamentos mais recentes. Qualquer coisa fora disso está sujeita a não funcionar.",
-        "help-label": "{{common.help}}",
-        "supported-version-label": "Na versão Kavita suportada",
-        "k+-unlocked-description": "Bem-vindo ao Kavita+! Kavita gerará eventos scrobble a partir de seu progresso, availações e Quero Ler assim que você registrar seus provedores de scrobbling na conta. Reserve algum tempo para garantir que você coloque paradas de scrobbling para qualquer série que você não queira scrobble.",
-        "license-mismatch": "A licença pode ser registrada para outra instância Kavita. Registre-se novamente para corrigir.",
-        "k+-license-overwrite": "A licença está registrada em outra instância do Kavita. Isso pode acontecer durante a reinstalação e raramente devido a atualizações do sistema. Selecione substituir para forçar o registro desta instância no Kavita+.",
-        "info-title": "Informações sobre licença",
-        "reset-tooltip": "Isso redefinirá a instância do servidor à qual a licença Kavita+ está vinculada. Requer e-mail e chave de licença",
-        "actions-title": "Ações",
-        "license-active-label": "Licença Ativa",
-        "expiration-label": "Expiração",
-        "valid-tooltip": "Válido",
-        "invalid-tooltip": "Inválido",
-        "reset-label": "Restaurar",
-        "delete-label": "Remover Licença",
-        "delete-tooltip": "Isso removerá a licença do Kavita para impedir que o Kavita fale com o Kavita+. Não cancela sua inscrição. Use 'gerenciar' primeiro para cancelar a assinatura.",
-        "manage-tooltip": "Atualizar informações de pagamento, cancelar/pausar assinatura, etc",
-        "faq-title": "FAQ",
-        "total-subbed-months-label": "Total de Meses Assinados",
-        "email-label": "E-mail Cadastrado",
-        "k+-already-registered-header": "Licença já registrada",
-        "overwrite": "Sobrescrever",
-        "k+-unlocked": "Kavita+ desbloqueado!",
-        "kavita+-warning": "O Kavita+ é independente do Kavita. Desinstalar sem primeiro cancelar sua assinatura dará continuidade ao ciclo de cobrança.",
-        "cancel-label": "Cancelar Assinatura",
-        "cancel-tooltip": "Cancele sua assinatura e exclua a licença no Kavita.",
-        "resend-license-email": "Enviar Licença para e-mail",
-        "resend-license-email-tooltip": "Reenvie a licença Kavita+ para o e-mail. A licença deve estar vinculada a este servidor para funcionar.",
-        "supportId-label": "Id de suporte"
     },
     "book-line-overlay": {
         "copy": "Copiar",
@@ -685,7 +630,8 @@
         "off": "{{reader-settings.off}}",
         "on": "{{reader-settings.on}}",
         "loading": "{{common.loading}}",
-        "read-count-tooltip": "Total de Leituras"
+        "read-count-tooltip": "Total de Leituras",
+        "kavitaplus-audit-alt": "Atividade Kavita+"
     },
     "metadata-fields": {
         "collections-title": "{{side-nav.collections}}",
@@ -954,7 +900,14 @@
         "reset": "{{common.reset}}",
         "image-num": "Imagem {{num}}",
         "apply": "{{common.apply}}",
-        "applied": "{{theme-manager.applied}}"
+        "applied": "{{theme-manager.applied}}",
+        "cover-locked": "Capa está bloqueada",
+        "cover-not-locked": "Capa não está bloqueada",
+        "reset-tab": "Redefinir",
+        "no-images": "Nenhuma imagem disponível",
+        "loading": "{{common.loading}}",
+        "select-image-alt": "Selecione uma imagem",
+        "download-cover": "Baixar Capa"
     },
     "download-indicator": {
         "progress": "{{percentage}}% baixado",
@@ -1272,7 +1225,7 @@
         "select-all": "{{common.select-all}}",
         "filter-label": "{{common.filter}}",
         "last-sync-title": "Última Sincronização:",
-        "source-url-title": "URL da fonte:",
+        "source-url-title": "URL da Fonte:",
         "total-series-title": "Total de Séries:",
         "missing-series-title": "Séries Ausentes:",
         "last-sync-tooltip": "Kavita sincroniza diariamente com o provedor de coleta upstream."
@@ -1326,7 +1279,10 @@
         "insights-section-title": "Insights",
         "admin-activity": "Atividade",
         "admin-device": "Dispositivos",
-        "remap-rules": "Regras de Remapeamento"
+        "remap-rules": "Regras de Remapeamento",
+        "my-activity": "Minha Atividade",
+        "admin-manage-kavitaplus-activity": "Gerenciar Atividade do Kavita+",
+        "scrobble-settings": "Conexões"
     },
     "collection-detail": {
         "no-data": "Não há itens. Tente adicionar uma série.",
@@ -1500,12 +1456,13 @@
     "import-mal-collection-modal": {
         "close": "{{common.close}}",
         "title": "Importar Pilha de Interesses do Mal",
-        "description": "Importa suas pilhas de interesse do Mal e cria Coleções no interior do Kavita",
+        "description": "Importe suas Pilhas de Interesses do MAL e crie Coleções no Kavita que sincronizam",
         "series-count": "{{common.series-count}}",
         "restack-count": "{{num}} Reempilhar",
-        "nothing-found": "Nada encontrado",
         "track": "Pista",
-        "by-author": "por {{author}}"
+        "by-author": "por {{author}}",
+        "no-data": "{{common.no-data}}",
+        "no-data-description": "Certifique-se de ter um token MAL válido e de seguir algumas Pilhas"
     },
     "import-cbl-modal": {
         "close": "{{common.close}}",
@@ -1945,7 +1902,7 @@
         "download": "Ocorreu um problema ao baixar este arquivo ou você não tem permissão",
         "not-found": "Essa url não existe",
         "generic": "Algo inesperado deu errado",
-        "rejected-cover-upload": "A imagem não pôde ser obtida através da URL. Faça download e upload do arquivo.",
+        "rejected-cover-upload": "A imagem não pôde ser obtida por meio da URL. Faça download e upload do arquivo.",
         "invalid-confirmation-url": "Url de confirmação inválida",
         "invalid-confirmation-email": "E-mail de confirmação inválido",
         "invalid-password-reset-url": "Url de redefinição de senha inválida",
@@ -2192,7 +2149,6 @@
         "smart-filter-deleted": "Filtro Inteligente Excluído",
         "smart-filter-updated": "Filtro Inteligente Criado/Atualizado",
         "external-source-already-exists": "Já existe uma Fonte Externa com o mesmo nome/host/chave de API",
-        "anilist-token-expired": "Seu token AniList expirou. O scrobbling não será mais processado até que você o gere novamente nas Configurações do Usuário > Conta",
         "collection-tag-deleted": "Etiqueta de coleção excluída",
         "force-kavita+-refresh-success": "Os metadados externos do Kavita+ foram invalidados",
         "collection-not-owned": "Você não possui esta coleção",
@@ -2247,7 +2203,9 @@
         "cbl-remap-rule-promoted": "Regra divulgação para global",
         "cbl-remap-rule-demoted": "Regra rebaixamento ao escopo do usuário",
         "confirm-delete-read-from-readinglist": "Você tem certeza de que quer remover todas as edições lidas desta lista de leitura? Isso não pode ser desfeito.",
-        "reading-list-sync-enqueued": "A Lista de Leitura foi enfileirada para sincronização."
+        "reading-list-sync-enqueued": "A Lista de Leitura foi enfileirada para sincronização.",
+        "tokens-expired": "Um ou mais tokens de conexão expiraram. O Scrobble/Sincronização está pausado até que você o regenere em Kavita+ > Conexões",
+        "confirm-rerun-backfill": "Você já gerou eventos de scrobble para {{provider}} pelo menos uma vez. O preenchimento retroativo pode atrasar o scrobble de eventos de leitura recentes. Tem certeza de que deseja continuar?"
     },
     "read-time-pipe": {
         "less-than-hour": "<1 Hora",
@@ -2440,7 +2398,16 @@
         "book-reader-tab": "Leitor de Livro",
         "pdf-reader-tab": "Leitor de PDF",
         "bookmark-image-tab": "Imagem",
-        "bookmark-text-tab": "Texto"
+        "bookmark-text-tab": "Texto",
+        "uploaded-tab": "Enviado",
+        "current-tab": "Atual",
+        "kavita-plus-tab": "Kavita+",
+        "other-tab": "Outro",
+        "all-tab": "Todas",
+        "scrobbles-tab": "Scrobbles",
+        "failed-tab": "Falhou",
+        "my-changes-tab": "Minhas Mudanças",
+        "scrobble-holds-tab": "Scrobble Pausados"
     },
     "common": {
         "reset-to-default": "Redefinir para o Padrão",
@@ -2570,24 +2537,46 @@
         "library-type": "Tipo de Biblioteca"
     },
     "match-series-modal": {
-        "description": "Selecione uma correspondência para religar os metadados do Kavita+ e regenerar eventos scrobble. Não Corresponde pode ser usado para impedir que Kavita corresponda a metadados e scrobbling.",
+        "description": "Selecione uma correspondência para reassociar os metadados do Kavita+ e regenerar os eventos de scrobble.",
         "close": "{{common.close}}",
-        "title": "Correspondente {{seriesName}}",
         "save": "{{common.save}}",
-        "no-results": "Não foi possível encontrar uma correspondência. Tente adicionar o URL de um provedor compatível e tente novamente.",
-        "query-label": "Consulta",
-        "query-tooltip": "Digite o nome da série, URL AniList/MyAnimeList/ComicBookRoundup. Os URLs usarão uma pesquisa direta.",
-        "dont-match-label": "Não Fazer Correspondência",
-        "dont-match-tooltip": "Opte por esta série de correspondência e scrobbling",
-        "search": "Pesquisar"
+        "dont-match-label": "Não corresponde",
+        "dont-match-tooltip": "Impedir que o Kavita faça a correspondência automática ou o scrobble desta série",
+        "search": "Pesquisar",
+        "title-prefix": "Corresponder",
+        "in-kavita": "No Kavita",
+        "dont-match-hint": "Use \"Não corresponder\" para desativar totalmente esta série.",
+        "try": "Tentar",
+        "searching-alt": "Pesquisando…",
+        "clear": "Limpar pesquisa",
+        "match-count": "{{ count }} correspondências",
+        "apply-match": "Aplicar correspondência",
+        "loading-alt": "Carregando resultados",
+        "empty-title": "Pesquisar por uma correspondência",
+        "empty-description": "Experimente buscar pelo título de uma série ou cole o link direto do AniList, MAL, MangaBaka, CBR ou Hardcover.",
+        "no-results-title": "Nenhuma correspondência encontrada",
+        "no-results-description": "Não encontramos nenhum resultado para \"{{ query }}\". Tente uma busca mais curta, o título romanizado ou o ID direto.",
+        "dont-match-active-title": "A opção \"Não corresponder\" está ativada",
+        "dont-match-active-description": "Esta série foi excluída da correspondência e scrobbling do Kavita +.",
+        "volume-count": "{{match-series-result-item.volume-count}}",
+        "chapter-count": "{{match-series-result-item.chapter-count}}",
+        "matched-to": "Atualmente correspondido a",
+        "searching-against": "Pesquisando em {{provider}}",
+        "selected-desc": "Selecionado porque: {{libraryType}} {{format}}",
+        "library-type": "Tipo de Biblioteca:",
+        "format-type": "Formato:",
+        "provider-help": "Um provedor por tipo de biblioteca"
     },
     "match-series-result-item": {
-        "volume-count": "{{server-stats.volume-count}}",
-        "chapter-count": "{{common.chapter-count}}",
-        "releasing": "Lançando",
-        "details": "Exibir página",
-        "updating-metadata-status": "Atualizando Metadados",
-        "issue-count": "{{common.issue-count}}"
+        "volume-count": "Vol {{ num }}",
+        "chapter-count": "Cap. {{ num }}",
+        "issue-count": "Número {{ num }}",
+        "more": "mais",
+        "matched-alt-count": "títulos alternativos correspondentes",
+        "selected-alt": "Selecionado",
+        "matched-alt": "Correspondência alternativa:",
+        "alt-titles": "Títulos alternativos",
+        "more-titles": "+{{count}} a mais"
     },
     "email-history": {
         "description": "Aqui você encontra todos os e-mails enviados por Kavita e para qual usuário.",
@@ -2754,7 +2743,7 @@
         "pdf-theme-tooltip": "Cor do tema do leitor",
         "reading-profile-library-settings-title": "Biblioteca",
         "delete": "{{common.delete}}",
-        "extra-tip": "Atribua perfis de leitura através do menu de ação em séries e bibliotecas, ou em massa. Ao alterar as configurações de um leitor, é criado um perfil oculto que lembra suas escolhas para aquela série (não para PDFs). Este perfil é removido quando você atribui um de seus próprios perfis de leitura à série. Mais informações podem ser encontradas no",
+        "extra-tip": "Atribua perfis de leitura por meio do menu de ação em séries e bibliotecas, ou em massa. Ao alterar as configurações de um leitor, é criado um perfil oculto que lembra suas escolhas para aquela série (não para PDFs). Este perfil é removido quando você atribui um de seus próprios perfis de leitura à série. Mais informações podem ser encontradas no",
         "make-default": "Definir como padrão",
         "layout-mode-label": "Modo de Layout",
         "add": "{{common.add}}",
@@ -3088,8 +3077,8 @@
         "key-bind-tooltip-navigate-to-settings": "Abrir as configurações mesmo sem estar usando um leitor",
         "key-bind-title-open-search": "Abrir pesquisa",
         "key-bind-tooltip-open-search": "Abrir a barra de pesquisa superior",
-        "key-bind-title-navigate-to-scrobbling": "Abrir Scrobbling",
-        "key-bind-tooltip-navigate-to-scrobbling": "Abrir a página de configurações na aba \"Scrobbling\"",
+        "key-bind-title-navigate-to-scrobbling": "Abrir Minha Atividade",
+        "key-bind-tooltip-navigate-to-scrobbling": "Abrir a página de configurações na aba Minha Atividade",
         "key-bind-title-escape": "Escape",
         "key-bind-tooltip-escape": "Fechar o contexto atualmente aberto",
         "key-bind-title-toggle-fullscreen": "Alternar tela cheia",
@@ -3147,7 +3136,7 @@
         "name-label": "Nome",
         "key-length-label": "Comprimento da Chave",
         "expiration-label": "Expiração",
-        "required-field": "{{validations.required-field}}",
+        "required-field": "{{validation.required-field}}",
         "total-key-length": "Comprimento Total da Chave: {{length}}",
         "cancel": "{{common.cancel}}",
         "close": "{{common.close}}",
@@ -3552,7 +3541,8 @@
         "comicVineId-label": "Id Comic Vine",
         "metronId-label": "Id Metron",
         "not-set-label": "Não definido",
-        "isbn-label": "{{edit-chapter-modal.isbn-label}}"
+        "isbn-label": "{{edit-chapter-modal.isbn-label}}",
+        "cbrId-label": "ID do Comic Book Roundup"
     },
     "cbl-match-tier-pipe": {
         "remap-rule": "Regra de Remapeamento",
@@ -3741,5 +3731,530 @@
         "reading-list": "{{add-to-list-modal.reading-list-label}}",
         "person": "Pessoa",
         "annotation": "Anotação"
+    },
+    "kavitaplus-activity": {
+        "description": "Atividade de leitura do Kavita sincronizada com serviços externos em seu nome - progresso, avaliações e status de leitura."
+    },
+    "manage-kavitaplus-activity": {
+        "description": "90 dias de metadados, correspondência, scrobble e sincronização de eventos. Faça a triagem das falhas e acione uma correspondência manual a partir daqui.",
+        "stats-events-label": "Eventos (24h)",
+        "stats-failures-label": "Falhas",
+        "stats-match-label": "Encontrados",
+        "stats-matched-label": "Encontrado {{percent}}%",
+        "stats-coverage-subtitle": "{{percent}}% coberto",
+        "stats-queue-label": "Fila",
+        "stats-unresolved": "{{count}} não resolvido",
+        "stats-stale-subtitle": "{{count}} parado",
+        "stats-blacklisted-subtitle": "{{count}} não conseguiu corresponder",
+        "filter-all": "Tudo",
+        "filter-match": "Correspondência",
+        "filter-metadata": "Metadados",
+        "filter-scrobble": "Scrobble",
+        "filter-sync": "Sincronizar",
+        "filter-status-label": "Filtro de status",
+        "today": "Hoje",
+        "yesterday": "Ontem",
+        "events-count": "{{count}} eventos",
+        "subject-label": "Assunto: {{subject}}",
+        "search-alt": "Pesquisar eventos",
+        "filter-subject-label": "Assunto",
+        "filter-user-label": "Usuário",
+        "filter-timeframe-label": "Período de Tempo",
+        "filter-timeframe-24h": "Últimas 24 Horas",
+        "filter-timeframe-7d": "Últimos 7 Dias",
+        "filter-timeframe-30d": "Últimos 30 Dias",
+        "system": "Sistema",
+        "next-scrobble": "Próximo Scrobble: {{date}}",
+        "filter-provider-label": "Provedor de Scrobble"
+    },
+    "kavitaplus-diff": {
+        "field-label": "Campo",
+        "before-label": "Antes",
+        "after-label": "Depois",
+        "null-value": "—",
+        "object-expanded": "expandido abaixo"
+    },
+    "scrobble-account-card": {
+        "provider-connected": "Conectado",
+        "provider-not-connected": "Não conectado",
+        "provider-expired": "Token expirado",
+        "provider-connect": "Conectar",
+        "provider-settings": "Configurações",
+        "provider-description": "Link para enviar o progresso",
+        "disabled": "{{cron-frequency-pipe.disabled}}"
+    },
+    "kavitaplus-timeline": {
+        "today": "Hoje",
+        "yesterday": "Ontem",
+        "events-count": "{{count}} eventos",
+        "load-more-label": "Carregar mais",
+        "empty-title": "Nada encontrado",
+        "empty-description": "Tente um filtro diferente ou faça algumas correspondências/leituras para preencher",
+        "system": "{{manage-kavitaplus-activity.system}}"
+    },
+    "audit-status-title-pipe": {
+        "success": "Sucesso",
+        "failure": "Falha",
+        "info": "Info"
+    },
+    "audit-subject-title-pipe": {
+        "series": "Séries",
+        "person": "Pessoa",
+        "collection": "Coleção",
+        "chapter": "Capítulo",
+        "global": "Global"
+    },
+    "metadata-field-change-kind-title-pipe": {
+        "relationships": "Relações",
+        "characters": "Personagens",
+        "artists": "Artistas",
+        "writers": "Escritores",
+        "tags": "Etiquetas",
+        "genres": "Gêneros",
+        "publication-status": "Estado da Publicação",
+        "age-rating": "Classificação Etária",
+        "external-ids": "IDs Externas",
+        "summary": "Resumo",
+        "title": "Título",
+        "release-date": "Data de Lançamento",
+        "release-year": "Ano de Lançamento",
+        "localized-name": "Nome Localizado"
+    },
+    "kavita-plus-event-description-pipe": {
+        "read-progress-sent": "{{chapter}}",
+        "rating-updated": "Avaliação atualizada: {{rating}}/5",
+        "add-want-to-read": "Adicionado ao quero ler",
+        "remove-want-to-read": "Removido de quero ler",
+        "review-submitted": "Análise enviada",
+        "fields-updated": "{{count}} campos atualizados",
+        "chapter-cover-updated": "Capa atualizada: {{chapter}}",
+        "series-cover-updated": "Capa da série atualizada",
+        "series-match-fixed": "Séries encontadas com {{matchName}}",
+        "collection-synced": "{{collectionName}}: {{itemCount}} itens sincronizados, {{missingCount}} ausentes",
+        "collection-item-added": "Adicionado a {{collectionName}}",
+        "person-cover-updated": "Capa atualizada para {{personName}}",
+        "person-alias-added": "Apelido '{{aliasAdded}}' adicionado para {{personName}}",
+        "sync-started-collection": "Iniciando sincronização de {{collectionName}} ({{itemCount}} itens)",
+        "sync-failed-collection": "Falha na sincronização de {{collectionName}}",
+        "sync-completed-want-to-read": "{{seriesMatched}} séries correspondidas para {{userName}}",
+        "read-status-update": "Status {{status}}",
+        "series-matched-against": "Correspondido com \"{{matchName}}\""
+    },
+    "kavita-plus-event-type-pipe": {
+        "series-matched": "Séries Encontradas",
+        "series-match-failed": "Falha na Correspondência",
+        "series-blacklisted": "Na lista negra",
+        "series-match-fixed": "Correspondência Corrigida",
+        "series-dont-match-set": "Nenhuma Correspondência Definida",
+        "metadata-fetched": "Metadados Buscados",
+        "metadata-updated": "Metadados Atualizados",
+        "cover-updated": "Capa Atualizada",
+        "chapter-metadata-updated": "Metadados do Capítulo Atualizado",
+        "chapter-cover-updated": "Capa do Capítulo Atualizada",
+        "person-cover-updated": "Capa da Pessoa Atualizada",
+        "person-alias-added": "Apelido da Pessoa Adicionado",
+        "collection-synced": "Coleção Sincronizada",
+        "collection-item-added": "Item da Coleção Adicionado",
+        "scrobble-created": "Scrobble Criado",
+        "scrobble-updated": "Scrobble Atualizado",
+        "scrobble-sent": "Scrobble Enviado",
+        "scrobble-failed": "Scrobble Falhou",
+        "scrobble-rate-limit": "Limite de Taxa Atingido",
+        "scrobble-skipped": "Scrobble Ignorado",
+        "scrobble-hold-added": "Pausa no Scrobble Adicionado",
+        "scrobble-hold-removed": "Pausa no Scrobble Removida",
+        "sync-started": "Iniciar Sincronização",
+        "sync-completed": "Sincronização Completada",
+        "sync-failed": "Sincronização Falhou"
+    },
+    "audit-log-messages": {
+        "rate-limit-hit": "Taxa Limite Alcançada",
+        "invalid-token": "Token AniList Inválido",
+        "unknown-series": "Séries Desconhecidas",
+        "series-dont-match": "Séries Marcadas como Não Correspondidas",
+        "scrobble-hold-active": "Série está Pausada",
+        "library-scrobbling-disabled": "Scrobbling da Biblioteca Desabilitada",
+        "token-expired": "Token do AniList Expirou"
+    },
+    "scrobble-provider-tag-badge": {
+        "view-on": "Exbir no {{ provider }}"
+    },
+    "confidence-chip": {
+        "strong": "Forte",
+        "likely": "Provavelmente",
+        "weak": "Fraco",
+        "doubt": "Dúvida"
+    },
+    "match-status-dot": {
+        "ongoing": "Em andamento",
+        "completed": "Concluído"
+    },
+    "search-input": {
+        "clear": "Limpar pesquisa"
+    },
+    "edit-license-key": {
+        "activate-license-label": "Chave de Licença",
+        "activate-email-label": "{{common.email}}",
+        "activate-discordId-label": "ID de Usuário do Discord",
+        "activate-discordId-tooltip": "Vincule sua conta Discord ao Kavita+. Isso concede acesso a canais ocultos para ajudar a moldar Kavita.",
+        "discord-validation": "Este não é um ID de usuário válido do Discord. Seu ID de usuário não é seu nome de usuário do Discord.",
+        "email-help": "Este é o e-mail cadastrado no Stripe",
+        "license-help": "Para sua segurança, a chave armazenada é criptografada no disco, digite-a novamente para atualizar.",
+        "help-label": "{{common.help}}",
+        "required-field-validation": "{{validation.required-field}}",
+        "license-length-validation": "A chave de licença deve ter 19 caracteres",
+        "license-format-validation": "Espera-se que a licença seja formatada como: XXXX-XXXX-XXXX-XXXX",
+        "discord-format-validation": "Espera-se que o Discord ID seja um ID de usuário de 19 números",
+        "email-format-validation": "Deve ser um endereço de e-mail válido",
+        "connect-with-discord": "Conecte-se com o Discord",
+        "connect-with-discord-help": "Ou {{connectWithDiscordBtn}} para preencher automaticamente"
+    },
+    "manage-license-key-modal": {
+        "title": "Licença Kavita+",
+        "last-validated": "última validação há {{timeAgo}}",
+        "activate-license": "Ativar Licença",
+        "close": "{{common.close}}",
+        "delete-license": "Excluir licença",
+        "reset-license": "Redefinir licença",
+        "save": "{{common.save}}"
+    },
+    "kavita-plus-api-name-title-desc-pipe": {
+        "series-matched-description": "Correspondido a provedores upstream",
+        "scrobbles-title": "Scrobbles",
+        "scrobbles-description": "Progresso enviado para provedores",
+        "mal-stack-import-title": "Pilhas MAL Importadas",
+        "mal-stack-import-description": "Pilhas de juros ingeridas",
+        "want-to-read-title": "Sincronizações de Quero Ler",
+        "want-to-read-description": "Sincronizado de MAL/AniList/Hardcover/MangaBaka",
+        "recommendations-title": "Recomendações",
+        "recommendations-description": "Recomendações externas carregadas",
+        "reviews-title": "Análises",
+        "reviews-description": "Análises externas carregadas",
+        "cover-requests-title": "Solicitações de Capa",
+        "cover-requests-description": "Capas de séries, capítulos e volumes",
+        "metadata-sync-title": "Sincronizações de Metadados",
+        "metadata-sync-description": "Atualizações de detalhes de séries",
+        "series-matched-title": "Séries Correspondidas"
+    },
+    "scrobble-provider-media-title-pipe": {
+        "anilist-label": "Mangá + Light Novels",
+        "mal-label": "{{scrobble-provider-media-title-pipe.anilist-label}}",
+        "mangabaka-label": "{{scrobble-provider-media-title-pipe.anilist-label}}",
+        "hardcover-label": "Livros",
+        "cbr-label": "Quadrinhos"
+    },
+    "scrobble-health": {
+        "title-label": "Provedores Upstream",
+        "checked-ago-label": "verificado há {{time}}",
+        "live-label": "vivo",
+        "refresh-alt": "Atualizar a saúde dos provedores",
+        "no-data-label": "Não há dados de saúde do provedor disponíveis"
+    },
+    "kavita-plus-billing-interval-pipe": {
+        "day-label": "diariamente",
+        "week-label": "semanalmente",
+        "month-label": "mensalmente",
+        "year-label": "anualmente",
+        "day-unit-label": "dia",
+        "week-unit-label": "semana",
+        "month-unit-label": "mês",
+        "year-unit-label": "ano"
+    },
+    "kavita-plus-upsell": {
+        "title": "Desbloquear Kavita+",
+        "description": "Uma assinatura premium que desbloqueia metadados, scrobbling e recomendações para cada usuário nesta instância Kavita.",
+        "wiki-link-label": "Leia o wiki",
+        "faq-btn-label": "FAQ",
+        "hero-headline-label": "Metadados, scrobbling e recomendações.",
+        "hero-subtitle-label": "Sincronize automaticamente o progresso da leitura, obtenha metadados avançados e conecte-se a AniList, MyAnimeList, Hardcover e MangaBaka - tudo a partir de uma assinatura, em todo o servidor.",
+        "start-cta-label": "Iniciar Kavita+",
+        "feature-list-link-label": "Veja a lista completa de recursos",
+        "price-label": "$4",
+        "price-per-month-label": "/ mês",
+        "price-promo-label": "$2 no seu primeiro mês",
+        "pricing-feature-1-label": "Uma assinatura – para todo o servidor",
+        "pricing-feature-2-label": "Cada usuário nesta instância se beneficia",
+        "pricing-feature-3-label": "Cancele a qualquer momento através do Stripe",
+        "pricing-feature-4-label": "Bloqueado por nó - sem cobrança por assento",
+        "providers-label": "Conecta-se a",
+        "providers-more-label": "+ mais chegando",
+        "benefits-section-label": "O que há na caixa",
+        "benefit-1-title-label": "Progresso da leitura com sincronização automática",
+        "benefit-1-body-label": "Envie o progresso para AniList, MangaBaka, Hardcover e muito mais - sem rastreamento manual.",
+        "benefit-2-title-label": "Avaliações & análises",
+        "benefit-2-body-label": "Obtenha avaliações e análises de AniList, MyAnimeList e ComicBookRoundup diretamente para Kavita.",
+        "benefit-3-title-label": "Metadados ricos, sem marcação",
+        "benefit-3-body-label": "Metadados automáticos para mangá, livros e quadrinhos. Arte de capa, resumos, gêneros e pessoas.",
+        "benefit-4-title-label": "Importar & sincronizar pilhas MAL",
+        "benefit-4-body-label": "Obtenha pilhas de juros e mantenha-as sincronizadas. Mais integrações de provedores chegando.",
+        "benefit-5-title-label": "Listas de leitura, em qualquer lugar",
+        "benefit-5-body-label": "Sincronize bidirecionalmente suas listas de leitura com provedores upstream como MAL e AniList.",
+        "benefit-6-title-label": "Desbloqueio em todo o servidor",
+        "benefit-6-body-label": "Uma assinatura, bloqueada por nó para o seu servidor. Cada usuário nesta instância se beneficia.",
+        "faq-section-title-label": "FAQ",
+        "faq-1-question-label": "O Kavita+ é separado do Kavita?",
+        "faq-1-answer-label": "Sim. Kavita permanece gratuito e de código aberto. Kavita+ adiciona serviços premium – desinstalar o Kavita não cancela sua assinatura.",
+        "faq-2-question-label": "E se eu tiver vários servidores?",
+        "faq-2-answer-label": "Cada licença Kavita+ é bloqueada por nó para um único servidor. Entre em contato com o suporte para migrar.",
+        "faq-3-question-label": "Como faço para cancelar?",
+        "faq-3-answer-label": "Use o botão Gerenciar para abrir o portal Stripe - cancele ou pause a qualquer momento.",
+        "faq-wiki-link-label": "FAQ completo na wiki"
+    },
+    "kavita-plus-connect-providers": {
+        "title": "Está tudo pronto - Uma última etapa",
+        "description": "Conecte os provedores para os quais você acessa. Kavita + preencherá seu histórico de leitura existente e manterá o progresso sincronizado (unidirecional) daqui para frente.",
+        "faq-btn-label": "FAQ",
+        "activated-title-label": "Licença ativada",
+        "activated-body-label": "Os recursos premium são desbloqueados para todos os usuários deste servidor.",
+        "skip-to-dashboard-label": "Pular para o painel",
+        "backfill-title-label": "Preencha seu histórico de leitura",
+        "backfill-body-label": "Conectar-se agora permite que Kavita+ extraia seu progresso existente desses serviços para que as séries em sua biblioteca sejam exibidas como já lidas. Você pode conectar mais posteriormente, mas o preenchimento é mais fácil logo após a ativação.",
+        "step-2-of-2-label": "Passo 2 de 2",
+        "skip-for-now-label": "Pular por enquanto",
+        "go-to-dashboard-label": "Vá para o painel",
+        "footer-hint-label": "Você pode conectar mais provedores posteriormente em Configurações → Kavita+ → Contas vinculadas."
+    },
+    "license-api-stats": {
+        "title": "Uso de API",
+        "description": "Chamadas que este servidor fez para Kavita+. Meramente informativo, não há limites.",
+        "last-30-days": "Últimos 30 dias",
+        "lifetime": "Vitalício",
+        "range-toggle-alt": "Alternar intervalo de uso da API"
+    },
+    "expired-license-api-stats": {
+        "title": "Instantâneo Final de Uso"
+    },
+    "license-dashboard": {
+        "title": "Licença & Kavita+",
+        "description-inactive": "Sua assinatura do Kavita+ expirou. Renove para restaurar a sincronização de metadados, o registro de leituras, as recomendações e muito mais.",
+        "description-active": "Assinatura, integrações e uso deste servidor.",
+        "faq-label": "FAQ",
+        "support-label": "Ajuda"
+    },
+    "discord-connect-card": {
+        "connect-title": "Conectar ao Discord",
+        "connect-subtitle": "Acesse canais exclusivos e exiba seu estilo",
+        "connect-button": "Conectar",
+        "connected-label": "Discord Conectado"
+    },
+    "expired-license-info-card": {
+        "title-label": "Última Assinatura",
+        "status-label": "Status",
+        "expired-on-label": "Expirado em",
+        "member-since-label": "Membro desde",
+        "total-months-label": "Total de meses"
+    },
+    "license-info-panel": {
+        "desc-active-label": "Assinatura Premium · para todo o servidor",
+        "desc-inactive-label": "Recursos premium pausados para todos os usuários",
+        "next-charge-label": "Próxima Cobrança",
+        "member-since-label": "Membro Desde",
+        "months-subscribed-label": "{{count}} meses de assinatura",
+        "version-label": "Versão do Kavita",
+        "supported-label": "Suportado",
+        "unsupported-label": "Não Suportado",
+        "version-sub-label": "na v{{version}}",
+        "expired-label": "Expirado",
+        "expires-label": "Expira em",
+        "days-ago-label": "há {{count}} dias",
+        "days-remaining-label": "{{count}} dias restantes",
+        "last-plan-label": "Último Plano",
+        "impacted-label": "Usuários Ativos Afetados",
+        "impacted-value-label": "{{count}} usuários",
+        "impacted-sub-label": "recursos premium pausados",
+        "days-left-label": "Dias Restantes",
+        "manage-label": "Gerenciar",
+        "renew-label": "Renovar",
+        "edit-license-label": "Editar licença",
+        "check-license-label": "Verificar",
+        "support-id-label": "ID de Suporte"
+    },
+    "metadata-fetch-trigger-title-pipe": {
+        "series-added": "Ativar automaticamente ao adicionar",
+        "on-demand": "Ao visitar a página",
+        "manual-match": "Manual",
+        "scheduled-refresh": "Agendado"
+    },
+    "register-license-key": {
+        "title": "Já possui uma licença?",
+        "description": "Insira a chave recebida no e-mail de compra para ativar o Kavita+ neste servidor.",
+        "activate-license": "Ativar Licença"
+    },
+    "kavita-plus-registration-error-code-pipe": {
+        "registration-failed": "Falha na ativação da licença. Verifique se a chave de licença e o e-mail estão corretos.",
+        "already-registered": "Esta licença está registrada em outro servidor. Use a opção \"Redefinir licença\" primeiro.",
+        "subscription-inactive": "Sua assinatura não está ativa. Renove em kavitareader.com.",
+        "internal-error": "Ocorreu um erro interno. Entre em contato com o suporte do Kavita+."
+    },
+    "kavita-plus-provider-health-status-pipe": {
+        "unknown-label": "Desconhecida",
+        "operational-label": "Operacional",
+        "degraded-label": "Degradada",
+        "down-label": "Fora do Ar"
+    },
+    "time-difference-pipe": {
+        "never": "Nunca",
+        "just-now": "agora mesmo",
+        "min": {
+            "ago": "há um minuto",
+            "in": "em um minuto"
+        },
+        "mins": {
+            "ago": "{{value}} minutos atrás",
+            "in": "em {{value}} minutos"
+        },
+        "hour": {
+            "ago": "há uma hora",
+            "in": "em uma hora"
+        },
+        "hours": {
+            "ago": "há {{value}} horas",
+            "in": "em {{value}} horas"
+        },
+        "day": {
+            "ago": "há um dia",
+            "in": "em um dia"
+        },
+        "days": {
+            "ago": "há {{value}} dias",
+            "in": "em {{value}} dias"
+        },
+        "month": {
+            "ago": "há um mês",
+            "in": "em um mês"
+        },
+        "months": {
+            "ago": "há {{value}} meses",
+            "in": "em {{value}} meses"
+        },
+        "year": {
+            "ago": "há um ano",
+            "in": "em um ano"
+        },
+        "years": {
+            "ago": "há {{value}} anos",
+            "in": "em {{value}} anos"
+        }
+    },
+    "scrobble-provider-settings-manager": {
+        "reviews-sync-label": "Sincronizar análises",
+        "reviews-sync-tooltip": "O Kavita enviará análises via scrobble para séries e capítulos correspondentes",
+        "progress-sync-label": "Sincronizar Progresso",
+        "progress-sync-tooltip": "O Kavita envia o progresso via scrobble ao concluir capítulos, ou o progresso do capítulo a cada mudança de página",
+        "rating-sync-label": "Sincronizar Avaliações",
+        "rating-sync-tooltip": "O Kavita envia avaliações via scrobble para séries e capítulos correspondentes",
+        "want-to-read-sync-label": "Sincronizar lista de Quero Ler",
+        "want-to-read-sync-tooltip": "Mantenha sua lista de Quero Ler sincronizada. Não altera os status de leitura",
+        "reviews-target-label": "Destino da análise",
+        "reviews-target-tooltip": "Define quem pode ver as análises sincronizadas; depende do suporte do provedor",
+        "filter-rules": "Filtros",
+        "highest-age-rating-label": "Classificação etária máxima",
+        "highest-age-rating-tooltip": "Classificação etária máxima (inclusive) que uma série pode ter para ser enviada via scrobble",
+        "automations": "Automações",
+        "inactive-series-rule-label": "Regra para séries inativas",
+        "inactive-series-rule-condition": "Se uma série/capítulo não foi lido há",
+        "rule-days-mark": "dias, marcá-lo como",
+        "rule-publication-exception": "exceto se o status de publicação for",
+        "dropped-series-rule-label": "Regra para séries abandonadas",
+        "dropped-series-rule-condition": "Se uma série/capítulo não foi lido há",
+        "all-libraries-label": "Todas as bibliotecas",
+        "all-libraries-tooltip": "Quando habilitado, o scrobble é executado em todas as bibliotecas aplicáveis. Desative para restringi-lo a bibliotecas específicas usando a seleção abaixo.",
+        "confirm-delete": "Tem certeza de que deseja desconectar {{provider}}",
+        "inactive-series-rule-days-aria": "Limite de inatividade da série em dias",
+        "inactive-series-rule-status-aria": "Status de transição para séries inativas",
+        "inactive-series-rule-excluded-publication-aria": "Status de publicação excluídos da regra de séries inativas",
+        "dropped-series-rule-days-aria": "Limite de abandono da série em dias",
+        "dropped-series-rule-status-aria": "Status de transição para séries abandonadas",
+        "dropped-series-rule-excluded-publication-aria": "Status de publicação excluídos da regra de séries abandonadas",
+        "backfill-events": "{{manage-user-scrobble-provider-modal.generate-scrobble-events}}",
+        "anilist-warning": "A sincronização com o AniList pode ser mais lenta em períodos de maior movimento. O MangaBaka oferece uma biblioteca mais ampla e sincronização consistentemente mais rápida.",
+        "description": "Gerencie o quê, quando e para onde os itens são enviados via scrobble. O scrobble é executado de hora em hora.",
+        "none-setup": "Você ainda não configurou nenhum provedor de scrobble! Clique no botão adicionar acima para começar",
+        "select-provider-title": "Novo Provedor de Scrobble",
+        "info": "Informações do Usuário",
+        "connect": "Conectar",
+        "connected": "Conectado",
+        "regenerate": "Regenerar",
+        "disconnect": "Desconectar",
+        "expires": "Expira {{time}}",
+        "last-synced": "Última sincronização {{time}}",
+        "not-setup": "Provedor não configurado; conecte-se para começar",
+        "sync-options": "Opções de sincronização"
+    },
+    "manage-user-scrobble-provider-modal": {
+        "close": "{{common.close}}",
+        "save": "{{common.save}}",
+        "title": "Gerencie seus dados de autenticação para {{provider}}",
+        "username-label": "Nome de usuário",
+        "authentication-token-label": "Token de Autenticação",
+        "valid-until-label": "Válido Até",
+        "last-synced-label": "Última Sincronização",
+        "not-synced": "Ainda não sincronizado",
+        "event-generation-label": "Último preenchimento retroativo de scrobble",
+        "event-generation-not-run": "Preenchimento retroativo ainda não executado",
+        "generate": "Gerar",
+        "generate-scrobble-events": "Preencher Eventos Retroativamente"
+    },
+    "scrobble-provider-description-pipe": {
+        "ani-list": "Tudo sobre Mangás e Light Novels",
+        "my-anime-list": "Sincronização de Quero Ler e Pilhas para Mangás e Light Novels",
+        "hardcover": "Tudo sobre Livros, Mangás e Light Novels!",
+        "manga-baka": "Tudo sobre Mangás e Light Novels"
+    },
+    "review-scrobble-target-name-pipe": {
+        "private": "Somente você",
+        "friends": "Amigos",
+        "public": "Todos"
+    },
+    "scrobble-read-status-pipe": {
+        "ignore": "Ignorar",
+        "want-to-read": "Quero Ler",
+        "read": "Lido",
+        "unread": "Não lido",
+        "dropped": "Abandonado",
+        "on-hold": "Em Espera"
+    },
+    "kavita-plus-subscription-status-pipe": {
+        "active": "Ativo",
+        "paused": "Pausado",
+        "cancelling": "Cancelando",
+        "expired": "Cancelado"
+    },
+    "kavitaplus-tooltip": {
+        "panel-title": "Kavita+: Registro de Auditoria",
+        "matched": "Correspondido",
+        "unmatched": "Não correspondido",
+        "filter-all": "Tudo",
+        "filter-match": "Corresponder",
+        "filter-metadata": "Metadados",
+        "filter-scrobble": "Scrobble",
+        "filter-sync": "Sincronizar",
+        "no-events": "Nenhum evento recente",
+        "no-data": "Sem dados disponíveis",
+        "loading": "{{common.loading}}",
+        "close": "{{common.close}}",
+        "refreshed": "Atualizado",
+        "next-refresh": "Próxima atualização",
+        "showing-latest": "Mostrando os {{count}} eventos mais recentes",
+        "my-activity": "Minha Atividade",
+        "admin-feed": "Feed do administrador",
+        "read-progress-sent-label": "Progresso de leitura - {{chapter}}",
+        "fields-updated": "{{count}} campos atualizados",
+        "rating-updated": "Avaliação atualizada",
+        "add-want-to-read": "Adicionado ao quero ler",
+        "remove-want-to-read": "Removido do quero ler",
+        "review-submitted": "Análise enviada",
+        "metadata-source": "Fonte de metadados",
+        "linked-to": "Vinculado a"
+    },
+    "metadata-provider-title-pipe": {
+        "hardcover": "Hardcover",
+        "mangabaka": "MangaBaka",
+        "cbr": "Comic Book Roundup"
+    },
+    "kavita-plus-audit-entry": {
+        "system": "{{manage-kavitaplus-activity.system}}",
+        "retry": "Tentar Novamente",
+        "match": "Correspondência"
     }
 }

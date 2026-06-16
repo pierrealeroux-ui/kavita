@@ -277,5 +277,6 @@
     "email.username-change.title": "Atualização de Mudança de Nome de Usuário",
     "email.username-change.description": "O nome de usuário da sua conta foi atualizado na instância Kavita de {{InvitingUser}}. Não é necessária nenhuma ação de você.",
     "cbl-import-download-from-url": "Não foi possível baixar o arquivo da URL",
-    "cbl-import-validation-types": "Apenas arquivos .cbl e .json são permitidos"
+    "cbl-import-validation-types": "Apenas arquivos .cbl e .json são permitidos",
+    "scrobble-provider-not-setup": "O provedor de scrobble {0} não está configurado"
 }
